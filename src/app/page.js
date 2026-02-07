@@ -5,6 +5,7 @@ import Hero from "@/sections/Hero";
 import Intro from "@/sections/IntroSection";
 import LastSection from "@/sections/LastSection";
 import LifeSection from "@/sections/LifeSection";
+import OurOffice from "@/sections/OurOffice";
 import ProfessionalBackground from "@/sections/ProfessionalBackground";
 import Specialties from "@/sections/Speciality";
 import SupportSection from "@/sections/SupportSection";
@@ -30,6 +31,10 @@ export default function Home() {
 
       <ScrollReveal>
         <Intro />
+      </ScrollReveal>
+
+      <ScrollReveal>
+        <OurOffice />
       </ScrollReveal>
 
       <ScrollReveal>
