@@ -1,0 +1,46 @@
+@import "tailwindcss";
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 100px;
+  background: #f6f2eb;
+}
+
+.hero-content {
+  max-width: 520px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  font-weight: 500;
+  color: #243a1d;
+  margin-bottom: 24px;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #243a1d;
+  margin-bottom: 40px;
+}
+
+.btn-outline {
+  border: 1px solid #243a1d;
+  padding: 14px 28px;
+  text-decoration: none;
+  color: #243a1d;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: #243a1d;
+  color: #fff;
+}
+
+.hero-image img {
+  width: 420px;
+  border-radius: 220px 220px 0 0;
+}
+
